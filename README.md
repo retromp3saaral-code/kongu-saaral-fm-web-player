@@ -36,5 +36,5 @@ Deploy this as a separate Cloudflare Worker/site project. Do not replace or modi
 ## Notes
 
 - The page uses `100svh`/`100vh` and hides overflow to keep the player within one viewport.
-- Browser audio autoplay is intentionally not attempted; the listener must press Play.
+- Browser audio autoplay is intentionally not attempted; the listeners must press Play.
 - The rotating record and visualizer animate when the stream is playing.
